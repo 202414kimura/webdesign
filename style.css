@@ -57,3 +57,34 @@ nav a:hover{
   font-weight:bold;
   background-image:url(Images/silvar.png);
 }
+/* メインコンテンツ css */
+main{
+  width:960;
+  padding-top:20px;
+  padding-left:20px;
+  padding-bottom:20px;
+  background-color:antiquewhite;
+  overflow:hidden;
+}
+h2{
+  font-size:24px;
+  width:400px;
+  height:60px;
+  marging-bottom:20px;
+  line-height:60px;
+  text-align:center;
+  color:darkred;
+  background-images:url(Images/silver-h2.png);
+}
+h3{
+  width:220px;
+  height:70px;
+  margin-top:20px;
+  margin-bottom:20px;
+  font-size:20px;
+  line-height:70px;
+  text-aling:center;
+  color:darkerd;
+  background-image:url(Images/frame.png);
+  float:left;
+}
