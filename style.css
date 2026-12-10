@@ -38,7 +38,7 @@ nav{
   padding-left:10px;
   padding-right:10px;
 }
-nav ul{list-style:none;}
+nav ul{list-style-type:none;}
 nav li{
   width:160px;
   height:60px;
@@ -59,7 +59,7 @@ nav a:hover{
 }
 /* メインコンテンツ css */
 main{
-  width:960;
+  width:960px;
   padding-top:20px;
   padding-left:20px;
   padding-bottom:20px;
@@ -70,7 +70,7 @@ h2{
   font-size:24px;
   width:400px;
   height:60px;
-  marging-bottom:20px;
+  margin-bottom:20px;
   line-height:60px;
   text-align:center;
   color:darkred;
